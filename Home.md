@@ -10,4 +10,4 @@ Second, we thank the StarCraft II AI community for sharing prior research and op
 
 Third, we would like to thank all the ECE department professors who taught us software engineering and machine learning knowledge. You introduced us to this challenging yet opportunity-rich field of study.
 
-![BlockDiagram](https://github.com/e35zhang/FYDP-SC2-AI/blob/main/BlockDiagramWhiteBackground.png)
+![BlockDiagram](https://github.com/mengzelyu/FYDP/blob/main/BlockDiagram.png)
